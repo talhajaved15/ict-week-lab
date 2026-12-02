@@ -23,3 +23,10 @@ Hello! My name is Muhammad Talha Javed.
 - Cyber Security
 - Technology
 - Learning new skills
+  
+## Cyber Security Topics
+
+- Network Security
+- Information Security
+- Password Protection
+- Safe Internet Browsing
