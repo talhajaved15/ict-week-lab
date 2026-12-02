@@ -16,3 +16,10 @@ Hello! My name is Muhammad Talha Javed.
 - Learn the basics of Cyber Security.
 - Understand GitHub and version control.
 - Improve my technical skills.
+
+## My Interests
+
+- Programming
+- Cyber Security
+- Technology
+- Learning new skills
